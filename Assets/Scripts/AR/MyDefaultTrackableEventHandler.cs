@@ -4,7 +4,8 @@ using UnityEngine.UI;
 using Vuforia;
 using System.Collections.Generic;
 
-[RequireComponent(typeof(ImageTargetBehaviour))]
+// Vuforia removes its observer components during Deinit when switching cameras.
+// Do not prevent that lifecycle; the callbacks below already handle a missing observer.
 public class MyDefaultTrackableEventHandler : MonoBehaviour {
     public Text TextTargetName;  // Cambio de Transform a Text
     [SerializeField] private GameObject _Cont_Texto, _Cont_Anim;
