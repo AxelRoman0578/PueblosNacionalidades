@@ -27,6 +27,7 @@
 /Assets/firebase_unity_sdk/
 /Assets/firebase_unity_sdk.meta
 /tmp/
+/Capturas/
 
 # Versiones antiguas de Vuforia; se conserva la utilizada
 /Packages/com.ptc.vuforia.engine-10.21.3.tgz
