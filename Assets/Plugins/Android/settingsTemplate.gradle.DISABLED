@@ -1,0 +1,15 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        google()
+        mavenCentral()
+    }
+}
+  include ":unityLibrary"
+  project(":unityLibrary").projectDir = file("./unityLibrary")
+
+ include ':unityLibrary:xrmanifest.androidlib'
+ include ":unityLibrary:FirebaseApp.androidlib"
+project(":unityLibrary:FirebaseApp.androidlib").projectDir = file("./unityLibrary/FirebaseApp.androidlib")
+
+include ':launcher', ':unityLibrary'

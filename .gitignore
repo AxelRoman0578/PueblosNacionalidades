@@ -1,0 +1,51 @@
+﻿# Archivos generados por Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+
+# Configuración local y archivos del IDE
+/.vs/
+/.vscode/
+/.plastic/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.opendb
+*.VC.db
+
+# Respaldos y descargas de instaladores
+/MigrationBackup/
+/Tools/SDK/
+/Assets/firebase_unity_sdk/
+/Assets/firebase_unity_sdk.meta
+/tmp/
+
+# Versiones antiguas de Vuforia; se conserva la utilizada
+/Packages/com.ptc.vuforia.engine-10.21.3.tgz
+/Packages/com.ptc.vuforia.engine-10.22.5.tgz
+/Packages/com.ptc.vuforia.engine-10.24.4.tgz
+
+# Claves privadas de firma
+/Assets/KeyStore/
+/Assets/KeyStore.meta
+/Assets/NewKeyStore/
+/Assets/NewKeyStore.meta
+*.keystore
+*.keystore.meta
+*.jks
+*.jks.meta
+
+# Compilaciones y archivos temporales
+*.apk
+*.aab
+*.tmp
+.DS_Store
+Thumbs.db

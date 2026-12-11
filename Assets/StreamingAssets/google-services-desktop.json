@@ -1,0 +1,123 @@
+{
+  "project_info": {
+    "project_number": "553763929388",
+    "firebase_url": "https://pueblos-y-nacionalidades-f4fd9-default-rtdb.firebaseio.com",
+    "project_id": "pueblos-y-nacionalidades-f4fd9",
+    "storage_bucket": "pueblos-y-nacionalidades-f4fd9.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:553763929388:android:7bfdba99f87d179177c089",
+        "android_client_info": {
+          "package_name": "com.UTPL.PueblosyNacionalidades"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "553763929388-al6qvk44ptn1e5g6obt50l4i1me4rb9j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.UTPL.PueblosyNacionalidades",
+            "certificate_hash": "fffa271127c21bd37e03b65489b0c3daac1b6b7b"
+          }
+        },
+        {
+          "client_id": "553763929388-gou2i3op6kt5der20t00umjk9luruaa5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.UTPL.PueblosyNacionalidades",
+            "certificate_hash": "6180ad83121537bfcaa5d49968ccba92686523a1"
+          }
+        },
+        {
+          "client_id": "553763929388-lr00b7kclmrv9iamo1o9bvbd1kd09cr0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.UTPL.PueblosyNacionalidades",
+            "certificate_hash": "43dfc76445fade6458ad4f9fc7271adc75470eb1"
+          }
+        },
+        {
+          "client_id": "553763929388-44lmg3cvjeuerqb4ftrt74doqgrn5248.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjs-tO-HJ4EeifRgGnRuyZCQ30LJnIq4Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "553763929388-1el5r3t86bm30i86j0mc0jd72q4lo7gb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "553763929388-hn155mkg5f9rjmap579rrdtfeof61v3b.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.UTPL.PueblosyNacionalidades.IOS"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:553763929388:android:660bd75ed9893fee77c089",
+        "android_client_info": {
+          "package_name": "com.UTPL.PueblosyNacionalidades.Android"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "553763929388-47rvf35652bqjioio3lhom84o5fd2jfi.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.UTPL.PueblosyNacionalidades.Android",
+            "certificate_hash": "d91451564c3cec4b186a27a02fdbc271c7bfc620"
+          }
+        },
+        {
+          "client_id": "553763929388-mf7ei1lu08leviop2cgqas3vt39q3hfp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.UTPL.PueblosyNacionalidades.Android",
+            "certificate_hash": "43dfc76445fade6458ad4f9fc7271adc75470eb1"
+          }
+        },
+        {
+          "client_id": "553763929388-44lmg3cvjeuerqb4ftrt74doqgrn5248.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjs-tO-HJ4EeifRgGnRuyZCQ30LJnIq4Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "553763929388-1el5r3t86bm30i86j0mc0jd72q4lo7gb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "553763929388-hn155mkg5f9rjmap579rrdtfeof61v3b.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.UTPL.PueblosyNacionalidades.IOS"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

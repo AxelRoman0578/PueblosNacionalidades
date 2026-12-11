@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="ZAPARA" size="0.100000 0.148491" />
+    <ImageTarget name="WAORANI" size="0.100000 0.148491" />
+    <ImageTarget name="SALASACA" size="0.100000 0.148491" />
+    <ImageTarget name="MONTUVIO" size="0.200000 0.296983" />
+    <ImageTarget name="KITUKARA" size="0.100000 0.148491" />
+    <ImageTarget name="KISAPINCHA" size="0.100000 0.148491" />
+    <ImageTarget name="KAYAMBI" size="0.100000 0.148491" />
+    <ImageTarget name="KARANKI" size="0.100000 0.148491" />
+    <ImageTarget name="EPERA" size="0.100000 0.148491" />
+    <ImageTarget name="ANDOA" size="0.100000 0.148491" />
+    <ImageTarget name="AI_COFAN" size="0.100000 0.148491" />
+    <ImageTarget name="AFRO" size="0.100000 0.148491" />
+    <ImageTarget name="SIONA" size="0.100000 0.148491" />
+    <ImageTarget name="KICHWA" size="0.100000 0.148491" />
+    <ImageTarget name="ACHUAR" size="0.100000 0.148491" />
+    <ImageTarget name="WARANKA" size="0.100000 0.148491" />
+    <ImageTarget name="TOMABELA" size="0.100000 0.148491" />
+    <ImageTarget name="PURUHA" size="0.100000 0.148491" />
+    <ImageTarget name="PASTOS" size="0.100000 0.148491" />
+    <ImageTarget name="PANZALEO" size="0.100000 0.148491" />
+    <ImageTarget name="PALTAS" size="0.100000 0.148491" />
+    <ImageTarget name="OTAVALO" size="0.100000 0.148491" />
+    <ImageTarget name="NATABUELA" size="0.100000 0.148491" />
+    <ImageTarget name="KANARI" size="0.100000 0.148491" />
+    <ImageTarget name="CHIBULEO" size="0.100000 0.148491" />
+    <ImageTarget name="TSA_CHILA" size="0.100000 0.148491" />
+    <ImageTarget name="MANTA" size="0.100000 0.148491" />
+    <ImageTarget name="HUANCAVILCA" size="0.100000 0.148491" />
+    <ImageTarget name="CHACHI" size="0.100000 0.148491" />
+    <ImageTarget name="AWA" size="0.100000 0.148491" />
+    <ImageTarget name="SHUAR" size="1.000000 1.486212" />
+    <ImageTarget name="SHIWIAR" size="1.000000 1.486212" />
+    <ImageTarget name="SECOYA" size="1.000000 1.486212" />
+    <ImageTarget name="SARAGURO" size="1.000000 1.486212" />
+  </Tracking>
+</QCARConfig>
